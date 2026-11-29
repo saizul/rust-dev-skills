@@ -1,0 +1,47 @@
+name: Bug report
+description: A script crashed, reported a wrong finding, or a skill gave wrong or unsafe advice
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste secrets, tokens (crates.io, registry, CI) or proprietary source code.**
+        Reduce the input to the smallest Cargo.toml / .rs / cargo JSON snippet that reproduces the problem.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - rust-workspace-setup
+        - rust-lint-ci
+        - rust-error-handling
+        - rust-borrow-checker
+        - rust-unsafe-review
+        - rust-async-review
+        - rust-testing-benches
+        - rust-dependency-audit
+        - rust-crates-publish
+        - validator / repository tooling
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: The command you ran, its output, and (for wrong findings) the smallest input file that shows it.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "Rust 1.91 stable, Python 3.12, macOS, Claude Code / Codex CLI"
+    validations:
+      required: true

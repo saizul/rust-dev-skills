@@ -1,0 +1,25 @@
+{
+  "name": "rust-dev-skills",
+  "displayName": "Rust Dev Skills",
+  "version": "0.1.0",
+  "description": "Agent Skills for Rust: Cargo workspaces, clippy/rustfmt CI, thiserror/anyhow, borrow-checker error explainer, unsafe review, tokio review, tests and benches, dependency audit and crates.io publishing, with tested offline helper scripts.",
+  "author": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "homepage": "https://github.com/saizul/rust-dev-skills",
+  "repository": "https://github.com/saizul/rust-dev-skills",
+  "license": "MIT",
+  "keywords": [
+    "rust",
+    "cargo",
+    "clippy",
+    "rustfmt",
+    "tokio",
+    "async",
+    "unsafe",
+    "borrow-checker",
+    "crates-io",
+    "thiserror"
+  ]
+}

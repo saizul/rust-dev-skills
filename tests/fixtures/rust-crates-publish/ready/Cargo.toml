@@ -1,0 +1,18 @@
+[package]
+name = "tiny-slug"
+version = "1.2.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Turn titles into URL slugs."
+license = "MIT OR Apache-2.0"
+repository = "https://example.com/acme/tiny-slug"
+readme = "README.md"
+keywords = ["slug", "url", "text"]
+categories = ["text-processing", "web-programming::http-server"]
+exclude = ["tests/data/"]
+
+[dependencies]
+unicode-normalization = "0.1"
+
+[dev-dependencies]
+test-helpers = { path = "../test-helpers" }

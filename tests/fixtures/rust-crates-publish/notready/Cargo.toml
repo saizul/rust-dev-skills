@@ -1,0 +1,12 @@
+[package]
+name = "my-crate"
+version = "1.0"
+edition = "2021"
+license = "MIT/Apache-2.0"
+keywords = ["one", "two", "three", "four", "five", "six-keyword-that-is-way-too-long"]
+categories = ["web", "parsing"]
+
+[dependencies]
+helper = { path = "../helper" }
+fork = { git = "https://example.com/acme/fork" }
+anything = "*"

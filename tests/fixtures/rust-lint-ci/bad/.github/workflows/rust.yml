@@ -1,0 +1,14 @@
+name: Rust
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions-rs/toolchain@v1
+        with:
+          toolchain: stable
+      # cargo clippy -- -D warnings  (disabled for now)
+      - run: cargo fmt --all
+      - run: cargo clippy
+      - run: cargo build

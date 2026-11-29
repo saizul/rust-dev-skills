@@ -1,0 +1,37 @@
+{
+  "name": "rust-dev-skills",
+  "description": "Agent Skills for practical Rust development: workspaces, CI, errors, borrow checker, unsafe, async, tests, dependencies and publishing.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "plugins": [
+    {
+      "name": "rust-dev-skills",
+      "source": "./",
+      "description": "Cargo workspaces, rustfmt/clippy CI, thiserror/anyhow error handling, borrow-checker explanations, unsafe and tokio reviews, tests and benches, dependency audits and crates.io releases.",
+      "category": "development",
+      "tags": [
+        "rust",
+        "cargo",
+        "clippy",
+        "tokio",
+        "async",
+        "unsafe",
+        "testing",
+        "crates-io"
+      ],
+      "skills": [
+        "./skills/rust-workspace-setup",
+        "./skills/rust-lint-ci",
+        "./skills/rust-error-handling",
+        "./skills/rust-borrow-checker",
+        "./skills/rust-unsafe-review",
+        "./skills/rust-async-review",
+        "./skills/rust-testing-benches",
+        "./skills/rust-dependency-audit",
+        "./skills/rust-crates-publish"
+      ]
+    }
+  ]
+}

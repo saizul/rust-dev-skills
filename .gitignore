@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Release artifacts (built by .github/workflows/release.yml)
+dist/
+
+# Rust build output if you build the fixtures with cargo (anchored to the repo root
+# and fixture crates; fixture source files are tracked)
+/target/
+tests/fixtures/**/target/
+
+# Never commit credentials
+.env
+.env.*
+!.env.example
+.cargo/credentials
+.cargo/credentials.toml
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

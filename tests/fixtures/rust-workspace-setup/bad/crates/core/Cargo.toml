@@ -1,0 +1,10 @@
+[package]
+name = "acme-core"
+version = "0.1.0"
+
+[dependencies]
+serde = { version = "1.0.200", features = ["derive"] }
+tokio = { workspace = true }
+
+[profile.release]
+lto = true

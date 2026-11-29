@@ -1,0 +1,41 @@
+# cargo-deny configuration: copy to the workspace root as deny.toml and run `cargo deny check`.
+# Written for recent cargo-deny releases; compare with `cargo deny init` if a key is rejected.
+
+[graph]
+all-features = true
+
+[advisories]
+# Vulnerabilities always fail. Unmaintained / unsound / yanked crates are reported too.
+yanked = "deny"
+ignore = [
+  # Every entry needs a reason and a review date, for example:
+  # { id = "RUSTSEC-0000-0000", reason = "code path not used; review 2027-01-01" },
+]
+
+[licenses]
+# Licenses your project accepts. Agree on this list with the project owner.
+allow = [
+  "MIT",
+  "Apache-2.0",
+  "Apache-2.0 WITH LLVM-exception",
+  "BSD-2-Clause",
+  "BSD-3-Clause",
+  "ISC",
+  "Unicode-3.0",
+  "Zlib",
+]
+confidence-threshold = 0.9
+
+[bans]
+multiple-versions = "warn"      # duplicates show up as warnings, not failures
+wildcards = "deny"              # no `*` requirements
+deny = [
+  # { name = "openssl", reason = "use rustls" },
+]
+skip-tree = []
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []

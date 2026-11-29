@@ -1,0 +1,6 @@
+# Clippy configuration (thresholds, not lint levels; levels belong in [workspace.lints]).
+# Keep msrv in sync with rust-version so clippy does not suggest newer APIs.
+msrv = "1.85"
+too-many-arguments-threshold = 8
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
